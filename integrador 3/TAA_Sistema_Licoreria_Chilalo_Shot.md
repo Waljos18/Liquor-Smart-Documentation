@@ -2,28 +2,28 @@
 
 ## Sistema Web de Gestión de Ventas e Inventario con IA aplicado a la licorería Chilalo Shot
 
-**Proyecto:** Chilalo Shot  
-**Código:** PROY-LICOR-PIURA-2025-001  
+**Proyecto:** Chilalo Shot
+**Código:** PROY-LICOR-PIURA-2025-001
 **Fecha:** Enero 2025
 
 ---
 
 # INTRODUCCIÓN
 
-El presente documento constituye el Trabajo Académico Aplicado (TAA) que documenta la investigación y el diseño de una solución tecnológica integral para la licorería **Chilalo Shot**, ubicada en Piura, Perú. Esta investigación surge de la necesidad identificada en las licorerías pequeñas (1-2 empleados) de la región de contar con sistemas de gestión modernos que optimicen sus operaciones, cumplan con normativas fiscales y mejoren su competitividad en el mercado.
+Este documento es el Trabajo Académico Aplicado (TAA) que describe la investigación y el diseño de una solución tecnológica para la licorería Chilalo Shot, negocio familiar ubicado en Piura, Perú. El punto de partida fue una observación concreta: los negocios pequeños de este rubro, que suelen operar con uno o dos empleados, rara vez cuentan con herramientas de gestión adecuadas a su escala, y eso termina costándoles más de lo que parece a primera vista.
 
-**¿Qué se ha investigado?** Se ha realizado un análisis exhaustivo del contexto operativo de las licorerías pequeñas en Piura, identificando los problemas críticos en los procesos de venta manual, control de inventario inexistente, incumplimiento normativo con SUNAT y la ausencia de herramientas tecnológicas adecuadas para su escala de negocio.
+**¿Qué se investigó?** Se revisó a fondo cómo trabaja actualmente Chilalo Shot: cómo registra sus ventas, cómo lleva (o más bien no lleva) el control del inventario, qué pasa con los comprobantes electrónicos que exige SUNAT y por qué, hasta ahora, ninguna solución ha funcionado de forma duradera. El diagnóstico fue bastante claro: los procesos manuales son el principal obstáculo para el crecimiento del negocio.
 
-**¿Por qué este trabajo?** Las licorerías como Chilalo Shot enfrentan pérdidas estimadas de S/. 33,000 anuales debido a procesos manuales obsoletos, multas por no emitir comprobantes electrónicos, descontrol de inventario y ventas perdidas por desabastecimiento. Existe una oportunidad estratégica de transformar estas operaciones mediante tecnología e inteligencia artificial.
+**¿Por qué este trabajo?** Porque las pérdidas que genera operar sin sistema son concretas y cuantificables. Se estimó que Chilalo Shot pierde alrededor de S/. 33,000 al año entre inventario descontrolado, multas por no emitir boletas electrónicas, ventas que se pierden por falta de stock y tiempo que se desperdicia en tareas que un sistema podría automatizar. No es una cifra menor para un negocio de esa escala.
 
-**Objetivos:** El trabajo tiene como objetivo general desarrollar e implementar un sistema web y aplicación móvil con inteligencia artificial que permita gestionar de manera integral las operaciones de venta, inventario, facturación electrónica y promociones, mejorando la eficiencia operativa y cumpliendo normativas fiscales.
+**Objetivos:** El propósito central es diseñar e implementar un sistema web y punto de venta con inteligencia artificial que permita manejar ventas, inventario, facturación electrónica y promociones de forma integrada, mejorando la operación sin complicar la vida de quienes lo usan a diario.
 
-**¿Cómo se realizó?** La investigación se ejecutó mediante análisis de documentos del negocio, revisión de normativas SUNAT, identificación de stakeholders, elicitación de requisitos funcionales y no funcionales, análisis de causas raíz del problema y evaluación de alternativas de solución desde las perspectivas de procesos, personas e infraestructura tecnológica.
+**¿Cómo se hizo?** A partir del análisis de los documentos del negocio, la normativa vigente de SUNAT, entrevistas con los stakeholders e identificación de requisitos funcionales y no funcionales. También se evaluaron las causas raíz del problema y se compararon distintas alternativas de solución antes de llegar a la propuesta final.
 
 **Contenido de los capítulos:**
 
-- **Capítulo I - Análisis del Negocio:** Contiene la descripción de la organización Chilalo Shot, su historia, visión, misión, organigrama, análisis FODA, identificación de necesidades, elicitación de requisitos, análisis del problema y propuesta de solución con sus alternativas.
-- **Capítulo II - Planificación del Proyecto:** Contiene el enfoque de gestión (Scrum) y ciclo de vida (Cascada para modelado), justificación del enfoque híbrido, arquitectura del software, modelos/artefactos a aplicar, y la planificación detallada: enunciado de alcance (EAP), objetivos, beneficios, cronograma, interesados, supuestos, restricciones, factores críticos de éxito, riesgos y matriz de comunicaciones.
+- **Capítulo I - Análisis del Negocio:** Describe la organización Chilalo Shot: su historia, visión, misión, organigrama, análisis FODA, necesidades identificadas, requisitos del sistema, análisis del problema y la propuesta de solución con sus alternativas evaluadas.
+- **Capítulo II - Planificación del Proyecto:** Explica el enfoque de gestión elegido (Scrum combinado con Cascada para el modelado), la arquitectura del software, los artefactos a usar, y toda la planificación: alcance, objetivos, beneficios, cronograma, interesados, supuestos, restricciones, factores críticos de éxito, riesgos y gestión de comunicaciones.
 
 ---
 
@@ -31,57 +31,44 @@ El presente documento constituye el Trabajo Académico Aplicado (TAA) que docume
 
 ## 1. GENERALIDADES
 
-El presente capítulo presenta el análisis integral del negocio de la licorería Chilalo Shot, organización cliente a la cual se le diseñará y ejecutará el **Sistema Web de Gestión de Ventas e Inventario con IA aplicado a la licorería Chilalo Shot** mediante la ejecución de un proyecto de desarrollo de software. El análisis incluye la comprensión de la organización, sus necesidades, el problema u oportunidad identificada y la propuesta de solución tecnológica.
+En este capítulo se presenta el análisis del negocio de Chilalo Shot, la organización cliente para la que se diseñará y construirá el **Sistema Web de Gestión de Ventas e Inventario con IA aplicado a la licorería Chilalo Shot**. El análisis abarca desde la comprensión de cómo funciona el negocio hoy, pasando por sus necesidades reales, hasta llegar a la propuesta concreta de solución tecnológica que se desarrollará como proyecto.
 
 ---
 
 ## 2. DESCRIPCIÓN DE LA ORGANIZACIÓN
 
-Chilalo Shot es una licorería de pequeño formato ubicada en la ciudad de Piura, Perú, que opera con un modelo de negocio familiar con 1 a 2 empleados, donde frecuentemente el propietario es uno de ellos. La organización se dedica a la comercialización de bebidas alcohólicas (cervezas, vinos, licores, whiskies) y productos complementarios, atendiendo principalmente al mercado local mediante venta presencial en su establecimiento. Cuenta con RUC 10028596796 y está en operación desde abril de 2023 hasta la actualidad.
+Chilalo Shot es una licorería pequeña ubicada en la ciudad de Piura, Perú. Funciona como negocio familiar con uno o dos empleados, donde habitualmente el propio dueño trabaja en el local. Se dedica principalmente a vender bebidas alcohólicas —cervezas, vinos, licores, whiskies— y productos complementarios, con atención presencial a clientes del sector. Cuenta con RUC 10028596796 y lleva funcionando bajo su administración actual desde abril de 2023.
 
-La licorería enfrenta los desafíos típicos del sector: procesos manuales de venta registrados en cuadernos, ausencia de control de inventario en tiempo real, incumplimiento de la obligación de emitir comprobantes electrónicos ante SUNAT, y limitaciones para implementar promociones o programas de fidelización. Estas condiciones generan pérdidas económicas significativas y limitan su capacidad de crecimiento y competitividad frente a establecimientos más tecnificados.
+Como ocurre con muchos negocios de este tipo, Chilalo Shot acumula problemas que nunca se resolvieron formalmente: las ventas se registran en cuadernos, no hay manera de saber cuánto stock queda sin revisar físicamente, no se emiten comprobantes electrónicos como exige SUNAT, y no existe ningún mecanismo real para fidelizar clientes ni para aplicar promociones de forma ordenada. Todo eso genera pérdidas concretas y limita las posibilidades de crecer o competir con negocios más tecnificados.
 
 ---
 
 ## 3. HISTORIA DE LA ORGANIZACIÓN
 
-A continuación se presenta la línea de tiempo con los hitos más significativos de Chilalo Shot desde su fundación hasta su estado actual:
+El local fue adquirido por el dueño actual en 2023, aunque ya venía operando unos dos años antes bajo otra administración. Desde ese cambio, el negocio siguió adelante, pero también fueron acumulándose problemas operativos que no se resolvieron formalmente. La siguiente línea de tiempo resume los momentos más importantes desde el inicio del establecimiento hasta el estado actual:
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    LÍNEA DE TIEMPO - CHILALO SHOT                            │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                             │
-│  2018 ────► FUNDACIÓN                                                       │
-│             Apertura del establecimiento en zona residencial de Piura.       │
-│             Operación inicial con venta minorista básica.                    │
+│  ~2021 ───► INICIO DE OPERACIONES                                           │
+│             Apertura del establecimiento (gestión anterior).                 │
+│             Aproximadamente dos años de funcionamiento como licorería.        │
 │                                                                             │
-│  2019 ────► CONSOLIDACIÓN DEL NEGOCIO                                       │
-│             Ampliación del catálogo de productos.                            │
-│             Establecimiento de clientes frecuentes en la zona.               │
+│  2023 ────► ADQUISICIÓN POR EL DUEÑO ACTUAL                                 │
+│             El propietario actual adquiere la licorería.                     │
+│             Continuidad del negocio bajo nueva administración.                │
+│             Operación desde entonces hasta la actualidad.                     │
 │                                                                             │
-│  2020 ────► ADAPTACIÓN PANDÉMICA                                            │
-│             Ajuste de horarios y medidas sanitarias.                         │
-│             Pérdidas temporales por restricciones.                           │
+│  2023-2025 ► CONSOLIDACIÓN Y DETECCIÓN DE NECESIDADES                        │
+│             Operación con procesos manuales (cuadernos, sin sistema).        │
+│             Identificación de problemas: multas SUNAT, inventario descontrolado. │
+│             Búsqueda de soluciones (Excel, POS genérico sin éxito).         │
 │                                                                             │
-│  2021 ────► RECUPERACIÓN Y CRECIMIENTO                                      │
-│             Retorno a operaciones normales.                                  │
-│             Incremento de la demanda local.                                  │
-│                                                                             │
-│  2022 ────► IDENTIFICACIÓN DE PROBLEMAS OPERATIVOS                           │
-│             Recepción de multas SUNAT por no emitir comprobantes.            │
-│             Evidencia de pérdidas por inventario descontrolado.              │
-│                                                                             │
-│  2023 ────► BÚSQUEDA DE SOLUCIONES                                          │
-│             Intentos con Excel para inventario (sin éxito).                  │
-│             Prueba de sistema POS genérico (inadecuado para necesidades).    │
-│                                                                             │
-│  2024 ────► DECISIÓN DE MODERNIZACIÓN                                       │
-│             Identificación de la necesidad de sistema integral.              │
+│  2026 ────► ESTADO ACTUAL - PROYECTO DE TRANSFORMACIÓN                      │
 │             Definición de requerimientos para licorería pequeña.             │
-│                                                                             │
-│  2025 ────► ESTADO ACTUAL - PROYECTO DE TRANSFORMACIÓN                      │
-│             Inicio del proyecto de Sistema Web de Gestión de Ventas e Inventario con IA.           │
+│             Inicio del proyecto de Sistema Web de Gestión de Ventas e Inventario con IA. │
 │             Objetivo: Digitalización completa de operaciones.                │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -93,7 +80,7 @@ A continuación se presenta la línea de tiempo con los hitos más significativo
 
 **"Ser la licorería líder en Piura reconocida por su servicio ágil, cumplimiento normativo y uso de tecnología innovadora que mejora la experiencia del cliente y la eficiencia operativa."**
 
-Esta visión anticipa el futuro deseado de Chilalo Shot, trazando un camino hacia la profesionalización del negocio mediante la adopción tecnológica, presentando una imagen clara y compartida que sirve de inspiración y motivación para la transformación operativa.
+Esta visión marca hacia dónde quiere llegar Chilalo Shot. No es solo una declaración de intenciones: plantea un negocio que se diferencia por cómo atiende al cliente y cómo gestiona sus operaciones, con la tecnología como herramienta concreta de mejora, no como un lujo reservado para empresas grandes.
 
 ---
 
@@ -101,40 +88,35 @@ Esta visión anticipa el futuro deseado de Chilalo Shot, trazando un camino haci
 
 **"Ofrecer a nuestros clientes una amplia variedad de bebidas de calidad con un servicio ágil y profesional, cumpliendo cabalmente con las normativas fiscales, mediante procesos eficientes y tecnología que optimice nuestra gestión, generando valor para clientes, empleados y la comunidad."**
 
-La misión define el propósito fundamental de Chilalo Shot: su actividad principal (comercialización de bebidas), el mercado al que se dirige (clientes locales de Piura), los valores que la guían (calidad, eficiencia, cumplimiento normativo) y su razón de ser distintiva.
+La misión expresa lo que Chilalo Shot hace y para quién lo hace. Hay tres elementos centrales: el producto (bebidas de calidad), la forma de entregarlo (ágil y profesional) y el marco operativo en que trabaja (cumplimiento normativo, eficiencia). Es una misión que reconoce que operar bien no es solo vender, sino hacerlo de forma ordenada y con responsabilidad.
 
 ---
 
-## 6. ORGANIGRAMA Y FUNCIONES DE LAS PRINCIPALES ÁREAS
+## 6. ORGANIGRAMA TIPO MOF
 
-A continuación se presenta el organigrama con un máximo de tres niveles jerárquicos, mostrando las áreas principales y sus relaciones. Se destaca el **Área de Ventas/Caja** donde se ejecutará el Proyecto del Sistema de Gestión.
+El organigrama de Chilalo Shot refleja su estructura real: es simple, con tres niveles jerárquicos y pocas áreas, algo que corresponde exactamente a cómo funciona un negocio familiar de esta escala. El **Área de Ventas/Caja** es donde se concentra la mayor parte de la actividad diaria y, por tanto, donde la solución tecnológica tendrá mayor impacto.
+
+**Figura.** Organigrama tipo MOF – Chilalo Shot (3 niveles). Elaborado a partir de `integrador 3/diagramas/Organigrama_MOF_Chilalo_Shot.puml`. Exportar a PNG/SVG desde [PlantUML](https://www.plantuml.com/plantuml/uml) para incluir la figura en el documento final.
 
 ```
-                    ┌─────────────────────────┐
-                    │   GERENCIA / DUEÑO      │
-                    │   (Administración)      │
-                    └───────────┬─────────────┘
-                                │
-        ┌───────────────────────┼───────────────────────┐
-        │                       │                       │
-        ▼                       ▼                       ▼
-┌───────────────┐     ┌─────────────────┐     ┌─────────────────┐
-│   VENTAS /    │     │   ALMACÉN /     │     │  CONTABILIDAD / │
-│     CAJA      │     │   INVENTARIO    │     │   FINANZAS      │
-│               │     │                 │     │                 │
-│ ★ ÁREA DONDE │     │  Control de     │     │  Facturación    │
-│   SE EJECUTA  │     │  stock y        │     │  electrónica    │
-│   EL PROYECTO │     │  productos      │     │  SUNAT          │
-└───────────────┘     └─────────────────┘     └─────────────────┘
+                         ┌─────────────────────────┐
+                         │   GERENCIA / DUEÑO     │
+                         │   (Administración)      │
+                         └────────────┬────────────┘
+                                       │
+           ┌───────────────────────────┼───────────────────────────┐
+           │                           │                           │
+           ▼                           ▼                           ▼
+  ┌─────────────────┐       ┌─────────────────┐       ┌─────────────────┐
+  │  VENTAS / CAJA  │       │ ALMACÉN /       │       │ CONTABILIDAD /  │
+  │                 │       │ INVENTARIO      │       │ FINANZAS        │
+  │ ★ Área donde   │       │                 │       │                 │
+  │   se ejecuta    │       │                 │       │                 │
+  │   el Proyecto   │       │                 │       │                 │
+  └─────────────────┘       └─────────────────┘       └─────────────────┘
 ```
 
-**Función principal del Área de Ventas/Caja (donde se ejecuta el Proyecto):**
-- Atención al cliente y procesamiento de ventas
-- Registro de transacciones y cobro
-- Aplicación de promociones y descuentos
-- Emisión de comprobantes de venta
-- Consulta de productos y precios
-- Integración con inventario (actualización de stock en cada venta)
+El Área de Ventas/Caja concentra las tareas más críticas del día a día: atender al cliente, procesar el cobro, registrar la venta, emitir comprobantes, aplicar descuentos cuando corresponde y actualizar el stock. Todo eso hoy se hace a mano o directamente no se hace, lo que convierte a esta área en el punto de mayor impacto para la solución propuesta.
 
 ---
 
@@ -155,9 +137,9 @@ A continuación se presenta el organigrama con un máximo de tres niveles jerár
 
 ## 8. IDENTIFICACIÓN DE LAS NECESIDADES (Problema u Oportunidad)
 
-La organización cliente presenta una necesidad crítica que combina aspectos de **problema** y **oportunidad**. Por un lado, la licorería Chilalo Shot opera actualmente con procesos manuales que generan ineficiencias significativas. El registro de ventas se realiza en cuadernos, propenso a errores de transcripción y pérdida de información. No existe control de inventario en tiempo real, lo que provoca desabastecimiento de productos populares, exceso de stock de productos de baja rotación, y pérdidas por productos vencidos que no se detectan a tiempo. La ausencia de emisión de comprobantes electrónicos genera multas recurrentes de SUNAT y excluye a la organización del mercado corporativo que requiere facturación electrónica.
+La situación de Chilalo Shot mezcla un problema concreto con una oportunidad que no conviene ignorar. El problema es que hoy trabajan con métodos que generan errores, demoras y pérdidas que se acumulan mes tras mes. Las ventas se anotan a mano en cuadernos, lo que hace prácticamente imposible tener información confiable sobre cuánto se vendió, qué productos rotan más o cuáles están próximos a vencerse. El inventario no se controla en tiempo real: se agotan los productos que más piden los clientes y al mismo tiempo hay stock parado de artículos de baja rotación. Y sin comprobantes electrónicos, SUNAT llega con multas que el negocio tampoco puede sostener.
 
-Por otro lado, existe una **oportunidad** de transformación: las tecnologías actuales permiten implementar soluciones integrales a costos accesibles para negocios pequeños. La inteligencia artificial, antes reservada a grandes empresas, está disponible mediante herramientas y servicios que pueden optimizar decisiones de compra, recomendar productos y predecir demanda. La digitalización permitiría a Chilalo Shot competir efectivamente, reducir el tiempo de venta de 3-5 minutos a 30-45 segundos, eliminar pérdidas por inventario descontrolado (estimadas en S/. 800/mes) y cumplir al 100% con normativas fiscales. La solución propuesta atendería estas situaciones de manera integral.
+Pero al mismo tiempo existe una oportunidad real. La tecnología que antes estaba reservada para empresas grandes hoy está disponible a costos que un negocio pequeño puede asumir. Con un sistema bien diseñado, Chilalo Shot podría reducir el tiempo de atención por venta de 3–5 minutos a unos 30 o 45 segundos, evitar las pérdidas mensuales por inventario descontrolado (estimadas en S/. 800 al mes), cumplir con SUNAT sin complicaciones y tomar mejores decisiones de compra con datos reales. La propuesta de solución busca atender ambas caras de este escenario: resolver el problema y aprovechar la oportunidad de transformación.
 
 ---
 
@@ -186,7 +168,7 @@ Por otro lado, existe una **oportunidad** de transformación: las tecnologías a
 
 ### 10.1 Definición del Problema u Oportunidad
 
-El problema central es la **operación con procesos manuales obsoletos** que generan ineficiencias, pérdidas económicas y limitación competitiva. La oportunidad es la **transformación mediante un sistema integral con IA** que digitalice operaciones, garantice cumplimiento normativo y proporcione herramientas avanzadas a un negocio pequeño.
+El problema central es operar con procesos manuales que ya no son sostenibles frente a las exigencias actuales del mercado y la normativa fiscal. El negocio pierde dinero, tiempo y clientes precisamente porque no cuenta con un sistema que automatice lo que hoy se hace a mano. La oportunidad, en cambio, está en aprovechar tecnología accesible —incluida la inteligencia artificial— para transformar esas operaciones y darle a Chilalo Shot las herramientas que necesita para competir y crecer dentro de su sector.
 
 ### 10.2 Comprensión de las Causas Raíz
 
@@ -221,7 +203,7 @@ El problema central es la **operación con procesos manuales obsoletos** que gen
 
 ## 11. PROPUESTA DE SOLUCIÓN
 
-La propuesta de solución atiende las **tres perspectivas principales**:
+La propuesta de solución atiende la situación desde tres ángulos complementarios:
 
 ### 11.1 Perspectiva de Procesos
 
@@ -250,13 +232,13 @@ La propuesta de solución atiende las **tres perspectivas principales**:
 | **Servicios TIC** | Hosting cloud (Render/Railway tier gratuito); Base de datos cloud (Supabase/Neon); OSE para SUNAT; Servicio de IA (Python/FastAPI) |
 | **App Móvil** | Android con Kotlin + Firebase (opcional, fases posteriores) |
 
-**Arquitectura:** Cliente-Servidor con API REST; sincronización en tiempo real; funcionalidad offline básica en POS.
+La arquitectura sigue un modelo cliente-servidor con API REST, sincronización en tiempo real y modo offline básico en el POS para cubrir cortes de conexión eventuales.
 
 ---
 
 ## 12. FACTIBILIDAD DEL PROYECTO
 
-La factibilidad del proyecto es la evaluación de si este puede ser llevado a cabo de manera exitosa. Se basa en tres pilares fundamentales: la disponibilidad de recursos tecnológicos (factibilidad técnica), la capacidad de las personas y la organización para asimilar la solución (factibilidad operativa) y la rentabilidad frente a costos y beneficios (factibilidad económica). A continuación se desarrolla cada pilar y, al final, una conclusión integral que sustenta la toma de decisiones estratégicas.
+Antes de comprometerse con un proyecto, vale la pena preguntarse si es posible ejecutarlo, si la organización puede asimilarlo y si económicamente conviene. A eso apunta el análisis de factibilidad: dar una respuesta fundamentada desde tres dimensiones —técnica, operativa y económica— que sustenten la decisión de avanzar.
 
 ---
 
@@ -264,7 +246,7 @@ La factibilidad del proyecto es la evaluación de si este puede ser llevado a ca
 
 **Evaluación de los recursos tecnológicos**
 
-Se analiza si la organización cuenta con las herramientas, software, hardware e infraestructura tecnológica necesarias para ejecutar el proyecto:
+Lo primero es revisar con qué cuenta hoy Chilalo Shot y si eso es suficiente para implementar la solución sin inversiones desproporcionadas:
 
 | Recurso / Aspecto | Estado actual en Chilalo Shot | ¿Permite ejecutar el proyecto? |
 |-------------------|-------------------------------|--------------------------------|
@@ -276,7 +258,7 @@ Se analiza si la organización cuenta con las herramientas, software, hardware e
 
 **Identificación de riesgos tecnológicos**
 
-Se anticipan posibles dificultades o limitaciones tecnológicas durante la ejecución del proyecto:
+No todo saldrá sin complicaciones, por eso también se anticipan los posibles problemas y cómo enfrentarlos:
 
 | Riesgo tecnológico | Descripción | Mitigación |
 |--------------------|-------------|------------|
@@ -285,7 +267,7 @@ Se anticipan posibles dificultades o limitaciones tecnológicas durante la ejecu
 | **Límites de tier gratuito en cloud** | Servicios gratuitos pueden tener cuotas de uso o disponibilidad limitada. | Monitoreo de uso; plan de migración a plan de pago bajo si crece el volumen; alternativas (Railway, Neon) ya identificadas. |
 | **Falla de equipo en punto de venta** | PC o laptop dañada impide operar el POS. | Sistema accesible desde navegador; posibilidad de usar otro dispositivo temporalmente; respaldo de datos en la nube. |
 
-**Conclusión técnica:** La organización cuenta con los recursos tecnológicos necesarios para ejecutar el proyecto, y los riesgos tecnológicos identificados son manejables con las mitigaciones propuestas. La factibilidad técnica es **alta**.
+**Conclusión técnica:** La infraestructura que tiene Chilalo Shot es suficiente para implementar el sistema sin requerir grandes inversiones. Los riesgos son reales pero manejables con las medidas señaladas. La factibilidad técnica es **alta**.
 
 ---
 
@@ -293,25 +275,23 @@ Se anticipan posibles dificultades o limitaciones tecnológicas durante la ejecu
 
 **Evaluación de las habilidades de los colaboradores**
 
-Se analiza si el personal posee las habilidades y conocimientos técnicos necesarios para asimilar la solución:
+El sistema tiene que poder ser usado por personas sin formación técnica especializada. Por eso, antes de diseñarlo, conviene revisar qué tan preparado está el equipo de Chilalo Shot para adoptarlo:
 
 | Colaborador | Habilidades actuales | Necesidad para el sistema | Valoración |
 |-------------|----------------------|---------------------------|------------|
 | **Dueño / Administrador** | Gestión del negocio, venta, manejo básico de PC/celular. | Uso del POS, reportes, configuración básica, emisión de comprobantes. | **Adecuada.** La interfaz se diseña para usuarios no técnicos; capacitación corta y documentación permiten asimilar la solución. |
 | **Empleado / Vendedor** | Atención al cliente, venta presencial, uso de cuaderno o calculadora. | Registro de ventas en POS, consulta de precios y stock, aplicación de promociones. | **Adecuada.** Tareas acotadas; curva de aprendizaje mínima (RNF-01); soporte en puesta en marcha. |
 
-No se requieren conocimientos de programación ni administración de sistemas; el equipo de desarrollo asume el despliegue y el soporte técnico inicial.
+El equipo de desarrollo se encargará del despliegue y el soporte técnico inicial, de modo que nadie en el negocio necesita saber programar ni administrar servidores.
 
 **Análisis de la estructura organizacional**
 
-Se evalúa si la estructura actual de la empresa es adecuada para el desarrollo e implementación del proyecto:
-
 | Aspecto estructural | Situación en Chilalo Shot | Adecuación al proyecto |
 |--------------------|---------------------------|-------------------------|
-| **Tamaño** | 1–2 personas (Gerencia/Dueño y Ventas/Caja). | **Adecuada.** El sistema está dimensionado para pocos usuarios; no se requieren múltiples áreas ni jerarquías complejas. |
-| **Roles** | Dueño asume administración y supervisión; vendedor atiende caja y ventas. | **Adecuada.** Los roles del sistema (Administrador, Vendedor) se alinean con la estructura actual; no exige reestructuración. |
-| **Área de impacto** | Ventas/Caja como área donde se ejecuta el proyecto (según organigrama, §6). | **Adecuada.** La intervención se concentra en una sola área, lo que facilita la coordinación y el seguimiento. |
-| **Toma de decisiones** | Centralizada en el dueño. | **Adecuada.** Facilita la aprobación del proyecto, la asignación de tiempo a capacitación y la adopción del cambio. |
+| **Tamaño** | El negocio opera con una o dos personas: el dueño actúa como gerente y, en algunos turnos, cuenta con un empleado en ventas y caja. | El sistema fue concebido para negocios de esta escala. No requiere configurar múltiples departamentos ni estructuras jerárquicas complejas; con dos perfiles de usuario queda cubierta toda la operación. |
+| **Roles** | El dueño gestiona y supervisa el negocio; el vendedor atiende directamente al cliente y opera la caja. | Los roles del sistema —Administrador y Vendedor— encajan de forma natural con cómo ya trabaja el equipo. No se necesita ninguna reestructuración: solo asignar el perfil correspondiente a cada persona. |
+| **Área de impacto** | La operación diaria se concentra en el área de Ventas/Caja, donde el proyecto tendrá su mayor efecto (ver organigrama, §6). | Al enfocarse en una sola área, la implementación resulta más sencilla, el seguimiento más directo y la resistencia al cambio menor, lo que favorece una adopción rápida y sostenida. |
+| **Toma de decisiones** | El dueño toma todas las decisiones de forma directa, sin depender de aprobaciones externas ni otras áreas. | Esa centralización juega a favor del proyecto: permite definir prioridades, organizar los tiempos de capacitación y responder a imprevistos con agilidad, sin capas intermedias de aprobación. |
 
 **Evaluación de procesos, actividades y tareas impactadas por la solución**
 
@@ -324,17 +304,17 @@ Se evalúa si la estructura actual de la empresa es adecuada para el desarrollo 
 | **Aplicación de promociones** | Manual o inexistente. | Módulo de promociones y packs; aplicación automática en la venta. |
 | **Reportes y análisis** | No hay reportes sistemáticos; decisiones por intuición. | Dashboard y reportes exportables; insights para compras y ventas. |
 
-Las tareas impactadas son las que hoy generan mayor carga y error; la solución las simplifica o automatiza, lo que favorece la adopción por parte del personal.
+Los procesos más afectados son precisamente los que mayor carga generan hoy. Al simplificarlos o automatizarlos, la adopción del sistema se vuelve más natural para el personal.
 
-**Conclusión operativa:** Los colaboradores tienen el perfil adecuado para asimilar la solución con capacitación y soporte acotados; la estructura organizacional es adecuada para el proyecto y no requiere cambios; los procesos impactados son precisamente los que se buscan mejorar. La factibilidad operativa es **alta**.
+**Conclusión operativa:** El personal tiene el perfil adecuado para aprender a usar el sistema con capacitación básica y soporte acotado. La estructura de Chilalo Shot se adapta bien al proyecto sin necesidad de cambios organizacionales. La factibilidad operativa es **alta**.
 
 ---
 
 ### 12.3 Análisis costo-beneficio y factibilidad económica
 
-**¿El proyecto es rentable según el diseño de la solución?**
+**¿Vale la pena económicamente?**
 
-Sí. Con el diseño de solución propuesto (desarrollo a medida, stack en la nube con tiers gratuitos e integración SUNAT), el proyecto es **rentable**: los beneficios esperados superan ampliamente los costos y el retorno de la inversión se produce en un plazo muy corto.
+Sí. Con el enfoque de desarrollo propuesto —software de código abierto, hosting en nube con tiers gratuitos e integración con SUNAT a través de un OSE— los costos de implementación son muy bajos en comparación con los beneficios que se esperan obtener.
 
 **Análisis de costos**
 
@@ -356,7 +336,7 @@ Presupuesto detallado de todos los costos asociados al proyecto:
 
 **Análisis de beneficios**
 
-Estimación de los beneficios esperados, tangibles e intangibles:
+Estimación de los beneficios esperados, tanto tangibles como intangibles:
 
 | Tipo | Beneficio | Estimación (anual) / Descripción |
 |------|-----------|-----------------------------------|
@@ -380,61 +360,27 @@ Estimación de los beneficios esperados, tangibles e intangibles:
 | **Periodo de recuperación (payback)** | 600 / (33,000/12) | **Menos de 1 mes**. |
 | **Viabilidad financiera** | Beneficios > Costos; payback muy corto | **Viable.** El proyecto es financieramente rentable. |
 
-**Conclusión económica:** El análisis de costos, beneficios y la relación costo-beneficio demuestran que el proyecto es **rentable** y **financieramente viable**. La inversión es baja y los beneficios tangibles e intangibles justifican la implementación desde el punto de vista económico.
+**Conclusión económica:** Los números son elocuentes. La inversión es mínima, el retorno llega en menos de un mes y los beneficios anuales proyectados superan ampliamente el costo de implementación. La factibilidad económica es **alta**.
 
 ---
 
 ### Conclusión de la factibilidad del proyecto
 
-En conjunto, la factibilidad del proyecto es un análisis integral que permite determinar si es **posible** (recursos tecnológicos suficientes y riesgos manejables), **viable** (personas y estructura organizacional adecuadas, procesos impactados de forma positiva) y **rentable** (beneficios que superan claramente los costos). Para el Sistema de Gestión de Ventas e Inventario con IA de Chilalo Shot, las tres dimensiones —técnica, operativa y económica— son favorables. Por tanto, **el proyecto es factible** y esta evaluación constituye una herramienta fundamental para la toma de decisiones estratégicas en la gestión del proyecto.
+Mirando las tres dimensiones en conjunto, el panorama es claro: el proyecto es técnicamente posible con la infraestructura disponible, operativamente viable dado el perfil del equipo y la estructura del negocio, y económicamente rentable con una relación costo-beneficio muy favorable. No hay una sola dimensión que plantee un obstáculo insalvable. **El proyecto es factible** y este análisis respalda la decisión de avanzar con su implementación.
 
 ---
 
 ## 13. ALTERNATIVAS A SOLUCIÓN PROPUESTA
 
-### Alternativa 1: Sistema POS Comercial de Marca (Ej. Tiendita, Fact, Siigo)
+Se evaluaron tres caminos posibles antes de definir la solución final. A continuación se describe cada uno y se fundamenta la elección.
 
-| Aspecto | Descripción |
-|---------|-------------|
-| **Características** | Sistema POS genérico comercial; facturación electrónica; inventario básico; soporte comercial |
-| **Ventajas** | Implementación rápida; soporte técnico incluido; actualizaciones por proveedor |
-| **Desventajas** | Costo elevado; no adaptado a licorerías; sin IA; mensualidad recurrente; dependencia de proveedor |
-| **Costo aproximado** | **USD 800 - 1,500** inicial + USD 30-80/mes de suscripción |
-| **Evaluación** | No recomendada por costo y falta de personalización para licorerías pequeñas |
+**Alternativa 1: Sistema POS Comercial de Marca (por ejemplo Tiendita, Fact, Siigo).** La idea sería adquirir un sistema POS ya hecho, con facturación electrónica incluida, soporte técnico y actualizaciones del proveedor. La ventaja es que funciona desde el primer día sin necesidad de desarrollo propio. El problema es el costo: entre USD 800 y 1 500 de inversión inicial más una suscripción mensual de USD 30 a 80, y encima sin adaptarse a las particularidades de una licorería pequeña ni incorporar inteligencia artificial. Para un negocio con los márgenes de Chilalo Shot, ese gasto recurrente es difícil de sostener. Por eso **no se recomienda** esta alternativa.
 
----
+**Alternativa 2: Hoja de cálculo (Excel o Google Sheets) con servicio de facturación externa.** Llevar el inventario y las ventas en planillas y contratar un OSE por separado para emitir comprobantes. Es la opción más barata al inicio —entre USD 50 y 150— y familiar para la mayoría de usuarios. Pero escala muy mal: los errores son frecuentes, no hay control en tiempo real, no reduce el tiempo de venta y exige una disciplina manual constante que termina siendo tan problemática como el cuaderno. Se considera una **solución temporal** que no resuelve el problema de fondo.
 
-### Alternativa 2: Solución con Hoja de Cálculo (Excel/Google Sheets) + Servicio de Facturación Externa
+**Alternativa 3: Desarrollo a medida (solución propuesta).** Un sistema construido específicamente orientado a licorerías pequeñas, con POS, inventario, facturación SUNAT, promociones e inteligencia artificial integrados desde el diseño. El costo de implementación es muy bajo en el contexto del proyecto académico (USD 30 a 150 en hardware opcional más servicios en tier gratuito), el código queda en manos del negocio y el sistema puede crecer con él. El único punto en contra es que requiere unas 14 semanas de desarrollo y acompañamiento del equipo al inicio. Sin embargo, la relación costo-beneficio es imbatible y la personalización para el contexto de una licorería en Piura marca la diferencia. Es la **alternativa recomendada**.
 
-| Aspecto | Descripción |
-|---------|-------------|
-| **Características** | Inventario y ventas en Excel/Sheets; facturación mediante OSE externo; reportes manuales |
-| **Ventajas** | Bajo costo inicial; familiaridad con herramientas; flexibilidad |
-| **Desventajas** | Propenso a errores; no escala; tiempo de venta no se reduce; sin control en tiempo real; sin IA; requiere disciplina manual |
-| **Costo aproximado** | **USD 50 - 150** (licencia Office o Sheets gratuito + servicio OSE básico USD 20-50/mes) |
-| **Evaluación** | Solución temporal; no resuelve problemas de eficiencia ni proporciona ventaja competitiva |
-
----
-
-### Alternativa 3: Desarrollo a Medida (Solución Propuesta)
-
-| Aspecto | Descripción |
-|---------|-------------|
-| **Características** | Sistema web + POS + IA desarrollado específicamente para licorerías pequeñas; integración SUNAT nativa; módulos de recomendación y predicción |
-| **Ventajas** | Adaptado a necesidades específicas; incluye IA; costo optimizado para proyecto académico; propiedad del código; escalable |
-| **Desventajas** | Tiempo de desarrollo (14 semanas); dependencia del desarrollador inicial |
-| **Costo aproximado** | **USD 30 - 150** (proyecto académico con herramientas gratuitas; hardware opcional adicional USD 110) |
-| **Evaluación** | **Recomendada** por mejor relación costo-beneficio, personalización y ventajas competitivas con IA |
-
----
-
-**Resumen comparativo de costos de adquisición aproximados:**
-
-| Alternativa | Costo Inicial Aprox. | Costo Recurrente |
-|-------------|---------------------|------------------|
-| Alternativa 1: POS Comercial | USD 800 - 1,500 | USD 30-80/mes |
-| Alternativa 2: Excel + OSE | USD 50 - 150 | USD 20-50/mes |
-| Alternativa 3: Desarrollo a Medida | USD 30 - 150 | USD 0 (tier gratuito) |
+En términos de costos comparativos: la alternativa 1 supone entre USD 800 y 1 500 iniciales más USD 30–80/mes; la alternativa 2, entre USD 50 y 150 iniciales más USD 20–50/mes; y la alternativa 3, entre USD 30 y 150 iniciales sin costo recurrente gracias al uso de servicios en tier gratuito. La opción 3 es la más conveniente para Chilalo Shot en todos los aspectos que importan.
 
 ---
 
@@ -442,54 +388,54 @@ En conjunto, la factibilidad del proyecto es un análisis integral que permite d
 
 ## 2.1 Enfoque de Gestión del Proyecto y del Ciclo de Vida a Aplicar
 
-Para el éxito del **Sistema Web de Gestión de Ventas e Inventario con IA aplicado a la licorería Chilalo Shot**, se ha determinado una estrategia dual que separa claramente la capa de administración del proyecto de la capa de ingeniería del producto.
+Para este proyecto se adoptó una estrategia que combina dos enfoques de forma deliberada: uno para administrar el proyecto y otro para construir el software. No son incompatibles; al contrario, se complementan bien cuando se entiende qué problema resuelve cada uno dentro del contexto del **Sistema Web de Gestión de Ventas e Inventario con IA aplicado a la licorería Chilalo Shot**.
 
 ### A. Gestión del Proyecto: Marco de Trabajo Scrum
 
-La administración de los recursos, el control del cronograma y la interacción con los interesados se regirá estrictamente bajo Scrum. Este marco gestionará la incertidumbre de los tiempos y la priorización de entregables.
+La administración de los recursos, el control del cronograma y la interacción con los interesados se regirá bajo Scrum. Este marco es adecuado porque el proyecto implica cierto nivel de incertidumbre: los requerimientos del dueño pueden ajustarse conforme ve funcionar el sistema, y la priorización entre módulos depende de lo que más impacte al negocio en cada momento.
 
-- **Ciclo de Trabajo:** Se operará en iteraciones fijas (Sprints) de 2 semanas.
-- **Control de Avance:** Se utilizarán los artefactos de gestión Product Backlog (Pila de Producto) y Sprint Backlog para monitorear el progreso de las tareas.
+- **Ciclo de Trabajo:** Sprints fijos de 2 semanas.
+- **Control de Avance:** Product Backlog (Pila de Producto) y Sprint Backlog para monitorear el progreso de las tareas.
 - **Roles de Gestión:**
-  - **Product Owner:** Representante del Dueño/Propietario de Chilalo Shot, encargado de maximizar el valor del negocio y priorizar funcionalidades (POS, inventario, facturación SUNAT, promociones, IA).
-  - **Scrum Master:** Facilitador encargado de eliminar impedimentos administrativos y asegurar el flujo del equipo de desarrollo.
+  - **Product Owner:** Representante del Dueño/Propietario de Chilalo Shot, encargado de priorizar funcionalidades (POS, inventario, facturación SUNAT, promociones, IA) según el valor para el negocio.
+  - **Scrum Master:** Responsable de facilitar el trabajo del equipo y resolver los impedimentos que frenen el avance.
 
 ### B. Modelado e Ingeniería del Software: Metodología en Cascada (Waterfall)
 
-La construcción técnica del software, específicamente el análisis, diseño y arquitectura de datos, seguirá un enfoque lineal y secuencial (Cascada). Dado que el sistema maneja transacciones de venta, integración con SUNAT y reglas de negocio críticas (precios, descuentos, stock), no se permite la improvisación en la estructura de datos.
+Para la parte técnica —diseño de base de datos, arquitectura, modelo de clases— se aplica un enfoque secuencial. La razón es directa: cuando un sistema maneja ventas, stock y comprobantes fiscales, no se puede improvisar la estructura de datos. Un error en el modelo al inicio cuesta mucho más corregirlo una vez que ya hay código escrito.
 
-- **Secuencialidad del Modelado:** No se iniciará la programación (fase de Codificación) de ningún módulo hasta que su Modelo de Base de Datos y Diagrama de Clases hayan sido finalizados y validados.
+- **Secuencialidad del Modelado:** Ningún módulo entra en desarrollo hasta que su Modelo de Base de Datos y Diagrama de Clases hayan sido finalizados y validados.
 - **Ciclo de Ingeniería:** Requisitos → Análisis → Diseño (Modelado) → Implementación → Pruebas.
 
 ---
 
 ## 2.2 Justificación del Enfoque del Proyecto a Aplicar
 
-La selección de este enfoque híbrido responde directamente a la necesidad de satisfacer los objetivos estratégicos del negocio de Chilalo Shot. La metodología no es un fin, sino el medio para asegurar la rentabilidad y la sostenibilidad de la licorería.
+La elección de este enfoque híbrido no es arbitraria. Responde directamente a las necesidades del negocio de Chilalo Shot y a los riesgos concretos que se quieren evitar.
 
 ### 1. Alineación con la Sostenibilidad Financiera (Reducción de Pérdidas y Cumplimiento SUNAT)
 
-El negocio requiere flujo de caja constante; las multas SUNAT y las pérdidas por inventario impactan la operatividad.
+Chilalo Shot necesita resultados pronto. Cada mes sin sistema sigue perdiendo plata por multas y por inventario descontrolado, y el negocio no puede darse ese lujo indefinidamente.
 
-- **Justificación de Negocio:** El uso de Scrum permite priorizar en los primeros Sprints el desarrollo del **Módulo de Punto de Venta (POS)** y del **Módulo de Facturación Electrónica SUNAT**. En lugar de esperar varios meses por un sistema completo (como en un enfoque 100% Cascada), el Dueño tendrá en un plazo acotado una herramienta funcional para registrar ventas y emitir comprobantes, acelerando el Retorno de Inversión (ROI) y reduciendo el riesgo de multas tempranamente.
+- **Justificación de Negocio:** Scrum permite priorizar en los primeros Sprints el módulo de POS y la integración con SUNAT. En lugar de esperar varios meses por un sistema completo (como ocurriría con un enfoque 100% Cascada), el dueño tendrá en un plazo acotado herramientas funcionales para registrar ventas y emitir comprobantes, acelerando el retorno de inversión y reduciendo el riesgo de multas más rápido.
 
 ### 2. Alineación con la Integridad de Datos y Cumplimiento Normativo
 
-La relación con SUNAT y la trazabilidad de ventas e inventario dependen de la precisión de la información. Un error en comprobantes o en stock puede derivar en sanciones o pérdidas.
+Los comprobantes electrónicos y el control de inventario requieren datos precisos y trazables. Un error puede derivar en sanciones de SUNAT o en comprobantes rechazados.
 
-- **Justificación de Negocio:** El uso de Waterfall para el Modelado garantiza la integridad de los datos. Al diseñar la base de datos de manera secuencial y rigurosa antes de programar, se asegura que las transacciones de venta, el stock y la facturación electrónica sean coherentes y cumplan con la normativa. Esto protege la imagen del negocio frente a clientes y SUNAT, evitando sanciones y rechazos de comprobantes.
+- **Justificación de Negocio:** Usar Waterfall para el modelado garantiza que la base de datos esté bien diseñada desde el inicio, con integridad referencial y coherencia entre ventas, stock y facturación electrónica. Eso protege al negocio y evita retrabajos costosos más adelante.
 
 ### 3. Alineación con la Eficiencia Operativa (Reducción de Costos y Carga Administrativa)
 
-La licorería busca optimizar márgenes reduciendo la carga manual y el tiempo de venta.
+El objetivo operativo es reducir el tiempo y el esfuerzo que hoy se va en tareas manuales que un sistema podría automatizar.
 
-- **Justificación de Negocio:** La gestión por Sprints (Scrum) permite identificar rápidamente qué procesos consumen más tiempo (ej. registro de ventas, consulta de precios, inventario) y enfocar los esfuerzos de desarrollo en automatizarlos primero. El modelado robusto (Waterfall) asegura que esta automatización sea escalable y no requiera correcciones costosas en el futuro, protegiendo la inversión (CapEx) y el tiempo de mantenimiento.
+- **Justificación de Negocio:** La gestión por Sprints permite identificar en cada iteración qué procesos generan más carga y enfocar el desarrollo ahí. El modelado robusto asegura que esa automatización sea sólida a largo plazo y no requiera correcciones costosas en el futuro.
 
 ---
 
 ## 2.3 Arquitectura del Software a Utilizar
 
-La arquitectura se define bajo el principio de diseño robusto (Waterfall) para soportar la gestión evolutiva (Scrum). Se utilizará una **Arquitectura en N-Capas** con el patrón **MVC (Modelo-Vista-Controlador)**.
+La arquitectura elegida es de **N-Capas** con el patrón **MVC (Modelo-Vista-Controlador)**. Esto separa responsabilidades, hace el sistema más fácil de mantener y permite que crezca sin romper lo que ya funciona.
 
 | Capa del Sistema | Responsabilidad en la Ingeniería (Waterfall) | Tecnologías |
 |------------------|----------------------------------------------|-------------|
@@ -507,26 +453,26 @@ Se distinguen los artefactos según su propósito: **Gestión (Scrum)** o **Inge
 
 ### Artefactos de Ingeniería y Modelado (Waterfall)
 
-Estos documentos definen la estructura inamovible del software.
+Estos documentos definen la estructura técnica del software y no cambian durante el desarrollo.
 
-1. **Diagrama de Clases (UML):** Plano técnico estático. Define las entidades (Producto, Venta, Cliente, Promoción, Comprobante, etc.) y sus relaciones estrictas. Es el "plano de construcción".
-2. **Modelo Entidad-Relación (MER):** Diseño normalizado de la base de datos. Garantiza que no existan duplicidad de ventas, inconsistencias en el stock ni errores en la facturación electrónica.
-3. **Diccionario de Datos:** Especificación detallada de cada campo (tipo de dato, longitud, restricciones) para asegurar la calidad de la información y la compatibilidad con SUNAT (tipos de documento, series, numeración).
+1. **Diagrama de Clases (UML):** Define las entidades del sistema (Producto, Venta, Cliente, Promoción, Comprobante, etc.) y las relaciones entre ellas. Es el plano técnico del que parte toda la codificación.
+2. **Modelo Entidad-Relación (MER):** Diseño normalizado de la base de datos. Garantiza que no haya duplicidad de ventas, inconsistencias de stock ni errores en la facturación electrónica.
+3. **Diccionario de Datos:** Especificación de cada campo (tipo de dato, longitud, restricciones) para asegurar compatibilidad con los formatos que exige SUNAT (tipos de documento, series, numeración).
 
 ### Artefactos de Gestión y Control (Scrum)
 
-Estos documentos gestionan el avance del proyecto.
+Estos documentos guían el avance del proyecto semana a semana.
 
-1. **Product Backlog (Pila de Producto):** Lista priorizada de necesidades del negocio (Historias de Usuario). Ej.: *"Como Dueño, quiero ver un reporte diario de ventas e ingresos"*; *"Como Vendedor, quiero registrar una venta en menos de 45 segundos"*.
-2. **Sprint Backlog:** Lista de tareas técnicas a realizar en las próximas 2 semanas.
-3. **Incremento:** La funcionalidad terminada y operativa entregada al final de cada Sprint (ej. POS básico, integración con OSE SUNAT).
-4. **Burndown Chart:** Gráfico para medir la velocidad del equipo y proyectar el cumplimiento de fechas clave (entrega de módulos, go-live).
+1. **Product Backlog (Pila de Producto):** Lista de necesidades del negocio expresadas como historias de usuario. Por ejemplo: *"Como Dueño, quiero ver un reporte diario de ventas e ingresos"*; *"Como Vendedor, quiero registrar una venta en menos de 45 segundos"*.
+2. **Sprint Backlog:** Tareas técnicas concretas a completar en las próximas dos semanas.
+3. **Incremento:** Lo que queda funcionando al final de cada Sprint (ej. POS básico, conexión con el OSE de SUNAT).
+4. **Burndown Chart:** Gráfico para ver si el equipo va al ritmo que corresponde y proyectar si se llegará a las fechas clave del cronograma.
 
 ---
 
 ## 2.5 Planificación del Proyecto
 
-La planificación del proyecto define cómo se ejecutará, controlará y cerrará el proyecto: alcance, objetivos, cronograma, beneficios, interesados, supuestos, factores críticos de éxito, riesgos y matriz de comunicaciones.
+Esta sección detalla cómo se ejecutará, controlará y cerrará el proyecto: alcance definido, objetivos, cronograma, beneficios esperados, quiénes son los interesados, qué se asume, qué restricciones existen, cuáles son los factores críticos de éxito, qué riesgos se anticipan y cómo se gestionará la comunicación con todos los involucrados.
 
 ---
 
@@ -580,7 +526,7 @@ El **Sistema Web de Gestión de Ventas e Inventario con IA aplicado a la licorer
 
 #### Objetivo general
 
-Desarrollar e implementar un sistema web y punto de venta con inteligencia artificial que permita a la licorería Chilalo Shot gestionar de manera integral las operaciones de venta, inventario y facturación electrónica, reduciendo pérdidas estimadas (S/. 33,000/año), cumpliendo normativas SUNAT y mejorando la eficiencia operativa en un plazo de 15 semanas.
+Desarrollar e implementar un sistema web y punto de venta con inteligencia artificial que le permita a la licorería Chilalo Shot gestionar de forma integrada sus operaciones de venta, inventario y facturación electrónica, reduciendo pérdidas estimadas en S/. 33,000 al año, cumpliendo con normativas SUNAT y mejorando la eficiencia operativa en un plazo de 15 semanas.
 
 #### Objetivos específicos
 
@@ -594,17 +540,17 @@ Desarrollar e implementar un sistema web y punto de venta con inteligencia artif
 
 ### 2.5.3 Beneficios del Proyecto
 
-1. **Reducción de tiempos:** Tiempo de venta reducido de 3–5 minutos a 30–45 segundos; reducción del tiempo diario en gestión manual (de 2–3 horas a aproximadamente 30 minutos).
-2. **Reducción de costos y pérdidas:** Disminución de pérdidas por inventario descontrolado (objetivo: de S/. 800/mes a ~S/. 160/mes); eliminación o reducción drástica de multas SUNAT por falta de comprobantes electrónicos.
-3. **Incremento de la capacidad operativa:** Mayor precisión del inventario (objetivo: de ~70% a 98%); ventas recuperadas por menor desabastecimiento (reducción estimada de S/. 1,200/mes a ~S/. 300/mes en ventas perdidas).
-4. **Incremento de la calidad y satisfacción:** Cumplimiento normativo sostenido; imagen de negocio formal; mejor experiencia del cliente por menor espera y disponibilidad de comprobantes.
+1. **Reducción de tiempos:** Tiempo de venta reducido de 3–5 minutos a 30–45 segundos; gestión manual que hoy ocupa 2–3 horas diarias bajará a aproximadamente 30 minutos.
+2. **Reducción de costos y pérdidas:** Pérdidas por inventario descontrolado pasan de S/. 800/mes a cerca de S/. 160/mes; multas SUNAT se eliminan o reducen drásticamente.
+3. **Mayor capacidad operativa:** Precisión del inventario sube de ~70% a 98%; ventas perdidas por desabastecimiento bajan de S/. 1,200/mes a aproximadamente S/. 300/mes.
+4. **Mejor calidad y satisfacción:** Cumplimiento normativo sostenido; imagen de negocio formal; clientes atendidos más rápido y con comprobante cuando lo soliciten.
 5. **Decisiones basadas en datos:** Reportes y predicción de demanda que permiten optimizar compras y surtido, reduciendo desperdicio y mejorando la rentabilidad.
 
 ---
 
 ### 2.5.4 Cronograma
 
-A continuación se presenta una representación gráfica del tiempo estimado para las fases y hitos principales del proyecto. Las actividades se ejecutan en Sprints de 2 semanas, alineados con la gestión Scrum, manteniendo el modelado en cascada por módulo antes de la codificación.
+Las actividades se organizan en Sprints de 2 semanas, con el modelado en cascada completado por módulo antes de entrar a codificación.
 
 ```
 CRONOGRAMA DEL PROYECTO — Sistema Chilalo Shot (14–15 semanas)
@@ -643,36 +589,36 @@ Hitos: ● Inicio  ● Diseño aprobado  ● POS operativo  ● SUNAT integrado 
 
 ### 2.5.6 Supuestos
 
-- El Dueño o un representante de Chilalo Shot tendrá disponibilidad para reuniones de seguimiento (al menos semanales) y para validar entregables en los plazos acordados.
-- La conectividad a internet en el establecimiento será suficiente para el uso del sistema web y la comunicación con el OSE de SUNAT; los cortes serán esporádicos y cubiertos por el modo offline del POS.
-- El proveedor OSE (Nubefact, Fact u otro) mantendrá APIs estables y compatibles con la normativa SUNAT vigente durante el periodo del proyecto.
-- Los recursos de cloud en tier gratuito (Render, Supabase/Neon) serán suficientes para el volumen de transacciones esperado de Chilalo Shot (1–2 usuarios, ventas minoristas).
-- El equipo de desarrollo dispondrá del tiempo y los recursos necesarios para cumplir los Sprints en 2 semanas según el plan.
+- El Dueño o alguien de su confianza estará disponible para reuniones de seguimiento al menos una vez por semana y para revisar los entregables en los plazos acordados.
+- La conexión a internet en el establecimiento será suficiente para el uso del sistema web y la sincronización con el OSE de SUNAT. Los cortes eventuales quedarán cubiertos por el modo offline del POS.
+- El proveedor OSE que se contrate mantendrá sus APIs estables y compatibles con la normativa de SUNAT durante el periodo del proyecto.
+- Los servicios cloud en tier gratuito (Render, Supabase/Neon) serán suficientes para el volumen de transacciones de un negocio de 1–2 usuarios con ventas minoristas.
+- El equipo de desarrollo tendrá tiempo y condiciones para completar los Sprints en los plazos definidos según el plan.
 
 ---
 
 ### 2.5.7 Restricciones
 
-- **Presupuesto:** Limitado a un rango aproximado de USD 30–150 (hardware opcional adicional); uso prioritario de software y servicios en tier gratuito.
-- **Plazo:** 14–15 semanas desde el inicio del desarrollo hasta el go-live; no se contemplan extensiones significativas.
-- **Recursos humanos:** Equipo de desarrollo reducido (1–3 personas); cliente con 1–2 personas para operación y validación.
+- **Presupuesto:** Limitado a un rango de USD 30–150 en hardware opcional; el software y los servicios se apoyan en opciones gratuitas o de muy bajo costo.
+- **Plazo:** 14–15 semanas desde el inicio del desarrollo hasta el go-live, sin margen para extensiones significativas.
+- **Recursos humanos:** Equipo de desarrollo de 1–3 personas; cliente con 1–2 personas disponibles para operación y validación.
 - **Alcance técnico:** No se incluyen integraciones con contabilidad o ERP externos ni aplicación móvil nativa para clientes en la primera entrega.
 
 ---
 
 ### 2.5.8 Factores Críticos de Éxito (FCE)
 
-1. **Cumplimiento de requisitos:** Entregar las funcionalidades acordadas (POS, inventario en unidades y packs, facturación SUNAT, promociones, reportes, IA básica) dentro del alcance definido en el EAP.
-2. **Gestión eficaz del tiempo:** Respetar los Sprints de 2 semanas y los hitos de cronograma (diseño aprobado, POS operativo, integración SUNAT, go-live) para no retrasar el retorno de inversión del cliente.
-3. **Comunicación eficaz:** Reuniones regulares con el Product Owner (Dueño); uso de la matriz de comunicaciones para informes y decisiones.
-4. **Calidad del modelado:** Completar y validar el modelo de datos y el diseño por módulo antes de codificar, para evitar retrabajos y asegurar integridad de ventas e inventario.
-5. **Adopción por el usuario:** Capacitación y documentación suficientes para que el Dueño y el Vendedor utilicen el sistema con confianza desde el primer día en producción.
+1. **Cumplimiento de requisitos:** Entregar las funcionalidades acordadas en el EAP (POS, inventario, SUNAT, promociones, reportes, IA básica) sin desviaciones de alcance que comprometan el valor para el cliente.
+2. **Gestión eficaz del tiempo:** Respetar los Sprints de 2 semanas y los hitos del cronograma (diseño aprobado, POS operativo, integración SUNAT, go-live). Los retrasos en módulos críticos impactan directamente el retorno de inversión.
+3. **Comunicación fluida:** Reuniones regulares con el Product Owner y uso de la matriz de comunicaciones para informes y decisiones oportunas.
+4. **Calidad del modelado:** Validar el modelo de datos y el diseño por módulo antes de codificar. Un modelo deficiente es mucho más costoso de corregir una vez que hay código escrito.
+5. **Adopción por el usuario:** Capacitación y documentación suficientes para que el Dueño y el Vendedor puedan usar el sistema con confianza desde el primer día en producción.
 
 ---
 
 ### 2.5.9 Riesgos
 
-Se utiliza el metalenguaje **Causa – Riesgo – Impacto** para describir los riesgos principales:
+Se usa el esquema **Causa – Riesgo – Impacto** para describir los principales riesgos del proyecto:
 
 | Causa | Riesgo | Impacto |
 |-------|--------|---------|
@@ -693,12 +639,12 @@ Define quién recibe qué información, con qué frecuencia y por cuál canal.
 | Dueño / Cliente (Chilalo Shot) | Informes de avance; estado de entregables | PDF / reunión | Semanal | Gerente de proyecto / Scrum Master | Correo electrónico; reunión virtual |
 | Equipo del proyecto | Seguimiento de tareas; impedimentos | Reunión | Semanal (Daily/ Sprint) | Scrum Master | Presencial / virtual |
 | Patrocinador (Dueño) | Informes de hitos; decisión de go-live | PDF | Al cierre de cada hito (aprox. mensual) | Gerente de proyecto | Email; reunión |
-| Equipo de desarrollo | Tareas del Sprint; definición de “hecho” | Plataforma / tablero | Diario (Sprint) | Product Owner / Scrum Master | Gestor de proyectos (ej. Jira, Trello, Notion) |
+| Equipo de desarrollo | Tareas del Sprint; definición de "hecho" | Plataforma / tablero | Diario (Sprint) | Product Owner / Scrum Master | Gestor de proyectos (ej. Jira, Trello, Notion) |
 | Usuario final (Vendedor) | Capacitación; novedades del POS | Sesión / guía | Al incorporar módulo; según necesidad | Equipo de desarrollo | Presencial / videollamada; manual de usuario |
 | OSE / Proveedor SUNAT | Consultas técnicas de integración | Documentación / correo | Según necesidad | Desarrollador backend | Email; documentación API |
 
 ---
 
-**Documento elaborado por:** [Nombre del Estudiante]  
-**Fecha:** Enero 2026  
+**Documento elaborado por:** [Nombre del Estudiante]
+**Fecha:** Enero 2026
 **Versión:** 1.0
